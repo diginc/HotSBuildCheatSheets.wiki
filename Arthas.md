@@ -18,4 +18,4 @@ Links: [HOTS Logs Source](https://www.hotslogs.com/Sitewide/HeroDetails?Hero=Art
 Games  | Win %  | Build     | Note
 -----  | -----  | -----     | ----
 N/A    | N/A    | [232-2-314](http://www.heroesfire.com/hots/talent-calculator/arthas#l0OA) | * Highest popularity talents, individually
-N/A    | N/A    | [132-2-223](http://www.heroesfire.com/hots/talent-calculator/arthas#hCDl) | * Highest win percentage talents, individually
+N/A    | N/A    | [132-2-213](http://www.heroesfire.com/hots/talent-calculator/arthas#hCDb) | * Highest win percentage talents, individually
